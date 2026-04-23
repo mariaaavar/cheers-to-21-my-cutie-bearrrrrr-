@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class=" page-bg">
+
+    <!-- Your message (must be inside body, NOT head) -->
+    <h1 class="title super-font">
+        I don’t really know much about LFC,
+        but I’m pretty sure you’d die for this 😭
+        so I just picked this quote because it felt really nice
+        and I hope you’d like it ♡ and I love you so much 💕
+    </h1>
+
+    <!-- Background Music -->
+    <audio id="bgm" src="assets/music.mp3" autoplay loop></audio>
+
+    <div class="center">
+        <img src="assets/friend.jpeg" class="profile">
+        <h1 id="wishText" class="wish super-font"></h1>
+    </div>
+
+    <script>
+        // Mobile browsers block autoplay — so we force play after any tap
+        const bgm = document.getElementById("bgm");
+
+        document.body.addEventListener("click", () => {
+            bgm.play();
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

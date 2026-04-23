@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffe6f2;
+}
+
+/* Background Image for Page 1 & 2 */
+.page-bg {
+    background: url("assets/lfc.png") no-repeat center center/cover;
+}
+
+.center {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+.title {
+    font-size: 50px;
+    color: white;
+    font-weight: 700;
+}
+
+.title-small {
+    font-size: 32px;
+    color: #ff0033;
+    margin-bottom: 20px;
+}
+
+.quote {
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+.btn {
+    padding: 12px 35px;
+    background: #ff3366;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.age-select {
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    margin-bottom: 20px;
+}
+
+.profile {
+    width: 260px;
+    height: 260px;
+    border-radius: 20px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.wish {
+    font-size: 32px;
+    color: #ff0033;
+    font-weight: bold;
+}
+.super-font {
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+}
+
+/* Choco falling */
+.choco {
+    position: fixed;
+    top: -60px;
+    width: 50px;
+    z-index: 9999;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(110vh); }
+}
